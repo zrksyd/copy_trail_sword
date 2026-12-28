@@ -1,0 +1,44 @@
+{
+    "new-dir-files": {
+        "fighter/trail/kirbycopy/c00": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],
+        "fighter/trail/kirbycopy/c01": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],
+        "fighter/trail/kirbycopy/c02": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],
+        "fighter/trail/kirbycopy/c03": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],
+        "fighter/trail/kirbycopy/c04": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],   
+        "fighter/trail/kirbycopy/c05": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],
+        "fighter/trail/kirbycopy/c06": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ],
+        "fighter/trail/kirbycopy/c07": [
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_col.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_nor.nutexb",
+            "fighter/kirby/model/copy_trail_sword/c00/def_trail_003_prm.nutexb"
+        ]
+    }
+}
