@@ -1,0 +1,8 @@
+display_name = "Kirby Keyblade"
+authors = "zrksyd"
+version = "1.0.0"
+description = """
+Gives Kirby a proper keyblade instead of a sparkling construct.
+This is WiFi-safe.
+"""
+category = "Fighter"
